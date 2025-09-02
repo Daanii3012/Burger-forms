@@ -1,0 +1,16 @@
+<div class="burger-list">
+  <h2>Formulario de Hamburguesas</h2>
+
+  <label>Filtrar por categoría:</label>
+  <select [(ngModel)]="categoriaSeleccionada">
+    <option *ngFor="let cat of categorias" [value]="cat">{{ cat }}</option>
+  </select>
+
+  <div
+    *ngFor="let burger of burgersFiltradas; let i = index"
+    class="burger-container"
+  >
+    <app-burguer-form [burger]="burger"></app-burguer-form>
+    <hr />
+  </div>
+</div>

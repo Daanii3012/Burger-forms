@@ -1,0 +1,21 @@
+<div class="burger-form">
+  <h3>{{ burger.name }}</h3>
+  <img [src]="burger.imageUrl" alt="{{ burger.name }}" class="burger-image" />
+
+  <form>
+    <label>Categoría:</label>
+    <select [(ngModel)]="burger.category" name="category">
+      <option value="Desayuno">Desayuno</option>
+      <option value="Almuerzo">Almuerzo</option>
+      <option value="Cena">Cena</option>
+    </select>
+
+    <label>Ingredientes:</label>
+    <textarea [(ngModel)]="burger.ingredients" name="ingredients"></textarea>
+
+    <label>Calorías:</label>
+    <input type="number" [(ngModel)]="burger.calories" name="calories" />
+
+    <button type="button" (click)="guardarBurger()">Guardar</button>
+  </form>
+</div>
